@@ -1,0 +1,88 @@
+---
+import Footer from "../components/Footer.astro";
+---
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Home</title>
+		<link rel="stylesheet" href="/styling.css" />
+	</head>
+	<body>
+			<!-- Global Header & Navigation -->
+    	<header>
+        	<nav>
+            	<ul>
+                	<li><a href="/">Home</a></li>
+                	<li><a href="/projects">Projects</a></li>
+                	<li><a href="/resume">Resume</a></li>
+                	<li><a href="/contact">Contact Me</a></li>
+            	</ul>
+        	</nav>
+        	<button id="theme-switch" class="js-required" aria-label="Switch to dark theme" style="display: none;">
+            	Display Mode 🎀
+        	</button>
+    	</header>
+
+    	<main>
+            <section>
+                <h1>Technical Projects</h1>
+                <p>Selected <strong>software engineering</strong> and <em>development</em> work.</p>
+            </section>
+
+            <!--Featured Facts Carrousel web component for Part 1-->
+            <section id = "facts-spotlight">
+                <h2>Facts Spotlight</h2>
+                <button id= "toggle-details" type= "button">Toggle Details</button>
+                <facts-spotlight></facts-spotlight>
+                <noscript>
+                    <p>Enable JavaScript to load live data for this widget.</p>
+                </noscript>
+            </section>
+
+            <section>
+                <h2>Featured Work</h2>
+            
+                <!-- Project Card 1 -->
+                <article>
+                    <header>
+                        <h3>Allegro - <b>AI-Integrated Software Issue Tracker</b> | Frontend & UI/UX</h3>
+                    </header>
+                    <figure>
+                        <picture>
+                            <img src="placeholder-project1.jpg" alt="Thumbnail for project" width="120" height="120">
+                        </picture>
+                        <figcaption>
+                            <p>Description</p>
+                            <p><strong>Tech Stack:</strong> tools & skills</p>
+                            <p>
+                                <a href="https://github.com" target="_blank">View Repository</a>
+                            </p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article>
+                    <header>
+                        <h3>Project Card 2 - <b>Project Name</b> Short Description</h3>
+                    </header>
+                    <figure>
+                        <picture>
+                            <img src="placeholder-project2.jpg" alt="Thumbnail for project" width="120" height="120">
+                        </picture>
+                        <figcaption>
+                            <p>Description</p>
+                            <p><strong>Tech Stack:</strong> tools & skills</p>
+                            <p>
+                                <a href="https://github.com" target="_blank">View Repository</a>
+                            </p>
+                        </figcaption>
+                    </figure>
+                </article>
+            </section>
+        </main>
+		<Footer />
+	</body>
+</html>
