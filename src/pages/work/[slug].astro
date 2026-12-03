@@ -1,0 +1,71 @@
+---
+import Head from "../../components/Head.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import workItems from "../../data/work.json";
+
+export function getStaticPaths() {
+  return workItems.map((item) => ({
+    params: { slug: item.slug },
+    props: { item },
+  }));
+}
+
+const { item } = Astro.props;
+
+const sectionLabels = {
+  projects: "Technical Projects",
+  experience: "Work Experience",
+  community: "Campus Org / Community Involvement",
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <Head title={`${item.title} | Work`} />
+  <body>
+    <Header />
+
+    <main>
+      <a href="/work">Back to Work</a>
+
+      <p>
+        {sectionLabels[item.section] || item.section}
+        {item.date ? ` · ${item.date}` : ""}
+      </p>
+
+      <h1>{item.title}</h1>
+      <p>
+        <strong>{item.role}</strong>
+        {item.organization ? ` · ${item.organization}` : ""}
+      </p>
+
+      {item.image?.src && (
+        <img src={item.image.src} alt={item.image.alt || item.title} />
+      )}
+
+      <p>{item.details || item.summary}</p>
+
+      {Array.isArray(item.highlights) && item.highlights.length > 0 && (
+        <section aria-labelledby="highlights-heading">
+          <h2 id="highlights-heading">Highlights</h2>
+          <ul>
+            {item.highlights.map((point) => (
+              <li>{point}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {item.url && (
+        <p>
+          <a href={item.url} target="_blank" rel="noopener noreferrer">
+            {item.linkLabel || "View Project / Link"}
+          </a>
+        </p>
+      )}
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,104 @@
+---
+import Head from "../components/Head.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import workItems from "../data/work.json";
+
+const technicalProjects = workItems.filter((item) => item.section === "projects");
+const workExperience = workItems.filter((item) => item.section === "experience");
+const communityInvolvement = workItems.filter((item) => item.section === "community");
+---
+<!DOCTYPE html>
+<html lang="en">
+	<Head title="Work" />
+	<body>
+		<Header/>
+
+    	<main>
+            <h1>Work</h1>
+
+            <!--Featured Facts Carrousel web component for Part 1-->
+            <section id = "facts-spotlight">
+                <h2>Facts Spotlight</h2>
+                <button id= "toggle-details" type= "button">Toggle Details</button>
+                <facts-spotlight></facts-spotlight>
+                <noscript>
+                    <p>Enable JavaScript to load live data for this widget.</p>
+                </noscript>
+            </section>
+
+            <section aria-labelledby="projects-heading">
+                <h2 id="projects-heading">Technical Projects</h2>
+                {technicalProjects.map((item) => (
+                <article>
+                    {item.image?.src && (
+                    <img src={item.image.src} alt={item.image.alt || item.title} />
+                    )}
+                    <h3>{item.title}</h3>
+                    <p>
+                    <strong>{item.role}</strong>
+                    {item.organization ? ` · ${item.organization}` : ""}
+                    {item.date ? ` · ${item.date}` : ""}
+                    </p>
+                    <p>{item.summary}</p>
+                    <a href={`/work/${item.slug}/`}>View details</a>
+                    {item.url && (
+                    <a href={item.url} target="_blank" rel="noopener noreferrer">
+                        {item.linkLabel || "External link"}
+                    </a>
+                    )}
+                </article>
+                ))}
+            </section>
+
+            <section aria-labelledby="experience-heading">
+                <h2 id="experience-heading">Work Experience</h2>
+                {workExperience.map((item) => (
+                <article>
+                    {item.image?.src && (
+                    <img src={item.image.src} alt={item.image.alt || item.title} />
+                    )}
+                <h3>{item.title}</h3>
+                    <p>
+                    <strong>{item.role}</strong>
+                    {item.organization ? ` · ${item.organization}` : ""}
+                    {item.date ? ` · ${item.date}` : ""}
+                    </p>
+                    <p>{item.summary}</p>
+                    <a href={`/work/${item.slug}/`}>View details</a>
+                    {item.url && (
+                    <a href={item.url} target="_blank" rel="noopener noreferrer">
+                        {item.linkLabel || "External link"}
+                    </a>
+                    )}
+                </article>
+                ))}
+            </section>
+
+            <section aria-labelledby="community-heading">
+                <h2 id="community-heading">Campus Org / Community Involvement</h2>
+                {communityInvolvement.map((item) => (
+                <article>
+                    {item.image?.src && (
+                    <img src={item.image.src} alt={item.image.alt || item.title} />
+                    )}
+                    <h3>{item.title}</h3>
+                    <p>
+                    <strong>{item.role}</strong>
+                    {item.organization ? ` · ${item.organization}` : ""}
+                    {item.date ? ` · ${item.date}` : ""}
+                    </p>
+                    <p>{item.summary}</p>
+                    <a href={`/work/${item.slug}/`}>View details</a>
+                    {item.url && (
+                    <a href={item.url} target="_blank" rel="noopener noreferrer">
+                        {item.linkLabel || "External link"}
+                    </a>
+                    )}
+                </article>
+                ))}
+            </section>
+        </main>
+		<Footer />
+	</body>
+</html>

@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "first-item-slug",
+    "section": "projects",
+    "title": "First Item Title",
+    "role": "Frontend Developer",
+    "organization": "Coursework",
+    "date": "Spring 2026",
+    "summary": "Short description shown on the /work index.",
+    "image": {
+      "src": "/images/first-item.png",
+      "alt": "Screenshot of first item"
+    },
+    "url": "https://github.com/example/first-item",
+    "linkLabel": "GitHub Repo",
+    "details": "Full write-up for the detail page.",
+    "highlights": [
+      "Key accomplishment or feature 1",
+      "Key accomplishment or feature 2"
+    ]
+  },
+  {
+    "slug": "second-item-slug",
+    "section": "experience",
+    "title": "Second Item Title",
+    "role": "Intern",
+    "organization": "Organization Name",
+    "date": "Sep 2026 – Present",
+    "summary": "Short description for the second entry.",
+    "image": {
+      "src": "/images/second-item.png",
+      "alt": "Preview for second item"
+    },
+    "url": null,
+    "linkLabel": null,
+    "details": "Full write-up for the second entry's detail page.",
+    "highlights": [
+      "Key responsibility or impact"
+    ]
+  },
+  {
+    "slug": "third-item-slug",
+    "section": "community",
+    "title": "Third Item Title",
+    "role": "Intern",
+    "organization": "Organization Name",
+    "date": "Sep 2026 – Present",
+    "summary": "Short description for the third entry.",
+    "image": {
+      "src": "/images/third-item.png",
+      "alt": "Preview for third item"
+    },
+    "url": null,
+    "linkLabel": null,
+    "details": "Full write-up for the third entry's detail page.",
+    "highlights": [
+      "Key responsibility or impact"
+    ]
+  }
+]
