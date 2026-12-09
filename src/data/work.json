@@ -1,60 +1,53 @@
 [
   {
-    "slug": "first-item-slug",
+    "slug": "allegro-slug",
     "section": "projects",
-    "title": "First Item Title",
-    "role": "Frontend Developer",
-    "organization": "Coursework",
-    "date": "Spring 2026",
-    "summary": "Short description shown on the /work index.",
+    "title": "AI-Integrated Software Issue Tracker (Allegro)",
+    "role": "Frontend Developer & UI/UX",
+    "organization": null,
+    "date": "Mar 2026 - June 2026",
+    "summary": "Team-based issue tracker for developers who want AI-assisted issue creation without giving up complete control of the workflow to agents. Humans manage issues in the web UI and can use their agents to work on and update those issues through our CLI tool.",
     "image": {
-      "src": "/images/first-item.png",
-      "alt": "Screenshot of first item"
+      "src": "/portfolio/AllegroPreview.png",
+      "alt": "Screenshot of Allegro Team page"
     },
-    "url": "https://github.com/example/first-item",
+    "url": "https://github.com/cse110-sp26-group1/cse110-sp26-group1",
     "linkLabel": "GitHub Repo",
-    "details": "Full write-up for the detail page.",
+    "details": "Created a React-based SDLC issue tracker web app to facilitate SWE team workflows featuring a 'Human-in-the-Loop' interface designed in Figma to audit and override GenAI-suggested bug resolutions. Integrated LLMs to update individual issues and manage “housekeeping” tasks through human-centered, responsive UI components to consume RESTful APIs, enabling real-time data synchronization between developer CLI tools and the web dashboard.",
     "highlights": [
-      "Key accomplishment or feature 1",
-      "Key accomplishment or feature 2"
+      "Ensured 95%+ UI stability by implementing a Playwright E2E testing suite and enforcing strict CI/CD linting protocols (ESLint/Stylelint) for enterprise-grade code quality."
     ]
   },
   {
-    "slug": "second-item-slug",
+    "slug": "ucsdhrfd-slug",
     "section": "experience",
-    "title": "Second Item Title",
-    "role": "Intern",
-    "organization": "Organization Name",
-    "date": "Sep 2026 – Present",
-    "summary": "Short description for the second entry.",
-    "image": {
-      "src": "/images/second-item.png",
-      "alt": "Preview for second item"
-    },
+    "title": "UCSD Human Resources",
+    "role": "HR Operations Intern",
+    "organization": "UC San Diego Campus Human Resources",
+    "date": "May 2026 – Present",
+    "summary": "Manages high-volume ticketing workflows within the ServiceNow HRSD platform, resolving technical inquiries and identifying administrative bottlenecks for the university community.",
+    "image": null,
     "url": null,
     "linkLabel": null,
-    "details": "Full write-up for the second entry's detail page.",
+    "details": "Manages high-volume ticketing workflows within the ServiceNow HRSD platform, resolving technical inquiries and identifying administrative bottlenecks for the university community. Acts as a functional analyst by identifying UI/UX friction points where GenAI automation could streamline record management and improve agent response times.",
     "highlights": [
-      "Key responsibility or impact"
+      "Maintains strict adherence to data privacy protocols and PII confidentiality using enterprise security standards."
     ]
   },
   {
-    "slug": "third-item-slug",
+    "slug": "wic-slug",
     "section": "community",
-    "title": "Third Item Title",
-    "role": "Intern",
-    "organization": "Organization Name",
-    "date": "Sep 2026 – Present",
-    "summary": "Short description for the third entry.",
-    "image": {
-      "src": "/images/third-item.png",
-      "alt": "Preview for third item"
-    },
+    "title": "UCSD Women in Computing (WIC)",
+    "role": "Tech Dev - Project Teams Intern",
+    "organization": "WIC",
+    "date": "Nov 2026 – Present",
+    "summary": "Shadowing and direct involvement with Tech Dev Project teams events and planning",
+    "image": null,
     "url": null,
     "linkLabel": null,
-    "details": "Full write-up for the third entry's detail page.",
+    "details": "Responsible for planning Project Teams event every quarter, including workshops, direct mentorship, and working directly with teams. Responsible for maintaining UCSD WIC website and mainting accurate information about sponsors, board members, and the BPC and EGDE Programs",
     "highlights": [
-      "Key responsibility or impact"
+      "Recipient of UCSD WIC GHC Scholars Award for the 2026 Grace Hopper Celebration"
     ]
   }
 ]

@@ -17,14 +17,33 @@ const communityInvolvement = workItems.filter((item) => item.section === "commun
     	<main>
             <h1>Work</h1>
 
-            <!--Featured Facts Carrousel web component for Part 1-->
-            <section id = "facts-spotlight">
-                <h2>Facts Spotlight</h2>
-                <button id= "toggle-details" type= "button">Toggle Details</button>
-                <facts-spotlight></facts-spotlight>
+            <!--Web Component for spotlight-->
+            <section aria-labelledby="spotlight-section-heading">
+                <div class="spotlight-toolbar">
+                    <h2 id="spotlight-section-heading">Quick-Scan Overview</h2>
+                    <label for="spotlight-mode-select">Spotlight Density</label>
+                    <select
+                        id="spotlight-mode-select"
+                        data-spotlight-control
+                        data-target-id="work-recruiter-spotlight"
+                    >
+                        <option value="compact">Compact</option>
+                        <option value="detailed">Detailed</option>
+                    </select>
+                </div>
+
+                <recruiter-spotlight
+                    id="work-recruiter-spotlight"
+                    username="ailynb006"
+                    mode="compact"
+                >
                 <noscript>
-                    <p>Enable JavaScript to load live data for this widget.</p>
+                    <p>
+                        Interactive GitHub spotlight requires JavaScript. Browse the full sections below
+                        or visit <a href="/resume">Resume</a> for a quick summary of experience and skills.
+                    </p>
                 </noscript>
+                </recruiter-spotlight>
             </section>
 
             <section aria-labelledby="projects-heading">
