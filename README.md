@@ -1,53 +1,8 @@
-# Astro Starter Kit: Minimal
+## Portfolio Site
 
-```sh
-npm create astro@latest -- --template minimal
-```
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-
-
-# Portfolio Site (SSG)
-
-This folder contains the files for the ssg exercise, demonstrating a shared footer astro component for index.astro ('/') and resume.astro ('/resume')
-
-## Setup, Build and preview
+## Build and Preview
+**Tested Node.js Version:** v24.15.0
+**Commands:**
 
 To install dependencies:
 ```bash
@@ -57,12 +12,18 @@ To build the static site:
 ```bash
     npm run build
 ```
-To preview both pages:
+To preview all pages:
 ```bash
     npm run preview
 ```
+**Generated Output Folder:** `dist/`
 
-## Capstone Part 4 : Questions about my site
+## Rebuild Checks (Parts 1 and 2)
+
+- **Shared Layout:** Updating shared layout or component files such as `src/components/Head.astro`, `src/components/Header.astro`, or `src/components/Footer.astro` and rebuilding (`npm run build`) updates navigation and shared chrome across built pages—verify on `https://extraordinary-semifreddo-296e1b.netlify.app/` and `https://extraordinary-semifreddo-296e1b.netlify.app/work`.
+- **Collection Data & Detail Routes:** Adding or updating entries in `src/data/work.json` and rebuilding regenerates the collection index (`https://extraordinary-semifreddo-296e1b.netlify.app/work`) and its detail route (`https://extraordinary-semifreddo-296e1b.netlify.app/work/wic-slug`).
+
+## Portfolio Walkthrough
 
 1. **Visitor Task & Design Decisions**
    - **Audience & Task:** My site is built for recruiters, friends, and classmates exploring what I build and how I work. A primary task is skimming my recent work on `/work` and opening an individual project's detail page to inspect what I built
@@ -101,5 +62,7 @@ To preview both pages:
         - **Edge cases & initialization:** Verify that a control with a missing or nonexistent `data-target-id` exits safely at line 376 without throwing errors, that initial page load still wires controls automatically, and that existing saved `localStorage` preferences still apply on load
 
 ## Extra Credit : Cookie Recipe Scaler
+
+**Deployed SPA URL:** `https://extraordinary-semifreddo-296e1b.netlify.app/` (linked from `/work` via an `<a>` tag)
 - **Implementation & Fetch Request:** Implemented on `/cookie-scaler` (`src/pages/cookie-scaler.astro`), backed by `/data/holiday-cookies.json` and `src/scripts/cookie-scaler.js` (linked from `/work` via an `<a>` tag). The `submit` event listener on `#scaler-form` validates inputs, displays a loading status, and calls `fetch("https://api.oq-134b.site/validate-inputs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ inputs: { recipe, servings, unit } }) })`. On HTTP `200`, `renderScaledRecipe()` scales ingredients from the returned values—formatting volume amounts as readable baking fractions (`1/2`, `3/4`, `1/3`, etc.) or scaled grams (`g`)—updates the result view without a reload, and syncs shareable query parameters via `history.pushState` and `popstate`
 - **What If we removed `preventDefault()` :** If `preventDefault()` was removed, the browser would execute its default form submission and create a new page instead of letting the script handle the interaction within the existing SPA
