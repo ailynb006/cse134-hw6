@@ -1,0 +1,73 @@
+---
+import Head from "../components/Head.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<!--Cookie Homepage!! Yes i will actually bake this many cookies irl lmao -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <Head title="Cookie Recipe Scaler"/>
+    <body>
+        <Header />
+
+        <main id="cookie-scaler-app">
+            <p><a href="/work"> Back to Work </a></p>
+            <h1>Holiday Cookie Recipe Scaler</h1>
+            <p>Pick a cookie recipe and serving count to plan your own baking &hearts; No need to leave the page!!</p>
+
+            <div id="status-banner" aria-live="polite">
+                <p id="scaler-status"></p>
+                <button type="button" id="retry-btn" hidden>Retry Request</button>
+            </div>
+
+            <section id="form-view" aria-labelledby="form-heading">
+                <h2 id="form-heading">Choose Recipe &amp; Servings</h2>
+                <form id="scaler-form">
+                    <div>
+                        <label for="recipe-input">Cookie Recipe</label>
+                        <select id="recipe-input" name="recipe" required>
+                        <option value="">Loading recipes...</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="servings-input">Target Servings (Cookies)</label>
+                        <input id="servings-input" name="servings" type="number" min="1" step="1" value="24" required />
+                    </div>
+
+                    <div>
+                        <label for="unit-input">Measurement System</label>
+                        <select id="unit-input" name="unit">
+                            <option value="cups" selected>Cups &amp; Spoons (Fractions)</option>
+                            <option value="grams">Grams (Metric)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Scale Recipe</button>
+                </form>
+            </section>
+
+            <section id="result-view" aria-labelledby="result-title" hidden>
+                <h2 id="result-title"></h2>
+                <p id="result-meta"></p>
+
+                <div>
+                    <label for="result-unit-select">Display Unit</label>
+                    <select id="result-unit-select">
+                        <option value="cups">Cups &amp; Spoons (Fractions)</option>
+                        <option value="grams">Grams (Metric)</option>
+                    </select>
+                </div>
+
+                <ul id="scaled-ingredients"></ul>
+                <button type="button" id="back-to-form">Change Recipe or Servings</button>
+            </section>
+        </main>
+        <Footer/>
+        <script>
+            import "../scripts/cookie-scaler.js";
+        </script>
+    </body>
+</html>

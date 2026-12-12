@@ -1,0 +1,95 @@
+[
+    {
+        "id": "gingerbread-cookies",
+        "name": "Gingerbread Cookies",
+        "author": "John Kanell (Preppy Kitchen)",
+        "baseServings": 14,
+        "prepTime": "30 minutes",
+        "cookTime": "20 minutes",
+        "chillTime": "4 hours",
+        "totalTime": "4 hours 50 minutes",
+        "description": "Soft, chewy gingerbread cut-outs spiced with ginger, cinnamon, cloves, and nutmeg have firmer edges so the cookies are sturdy enough for piped royal icing.",
+        "ingredients": [
+            { "amount": 3, "unit": "cups", "item": "all-purpose flour", "grams": 360 },
+            { "amount": 1, "unit": "teaspoon", "item": "baking soda" },
+            { "amount": 0.25, "unit": "teaspoon", "item": "salt" },
+            { "amount": 2, "unit": "teaspoons", "item": "ground ginger" },
+            { "amount": 1, "unit": "teaspoon", "item": "cinnamon" },
+            { "amount": 0.25, "unit": "teaspoon", "item": "ground cloves" },
+            { "amount": 0.25, "unit": "teaspoon", "item": "ground nutmeg" },
+            { "amount": 0.75, "unit": "cup", "item": "unsalted butter", "note": "room temperature", "grams": 170 },
+            { "amount": 0.75, "unit": "cup", "item": "firmly packed light brown sugar", "grams": 165 },
+            { "amount": 0.5, "unit": "cup", "item": "unsulphured molasses", "grams": 170 },
+            { "amount": 1, "unit": "large", "item": "egg", "note": "room temperature" },
+            { "amount": 1, "unit": "teaspoon", "item": "vanilla extract" },
+            { "amount": null, "unit": "to taste", "item": "royal icing or easy sugar cookie icing", "note": "for decorating" }
+        ]
+    },
+    {
+        "id": "chocolate-peppermint-bark-cookies",
+        "name": "Chocolate Peppermint Bark Cookies",
+        "author": "John Kanell (Preppy Kitchen)",
+        "baseServings": 24,
+        "prepTime": "15 minutes",
+        "cookTime": "10 minutes",
+        "coolTime": "10 minutes",
+        "totalTime": "35 minutes",
+        "description": "Rich double-chocolate cookies loaded with peppermint bark and crushed candy canes.",
+        "ingredients": [
+            { "amount": 1.75, "unit": "cups", "item": "all-purpose flour", "grams": 210 },
+            { "amount": 0.333, "unit": "cup", "item": "cocoa powder", "grams": 33 },
+            { "amount": 0.75, "unit": "teaspoon", "item": "baking soda" },
+            { "amount": 0.5, "unit": "teaspoon", "item": "salt" },
+            { "amount": 0.75, "unit": "cup", "item": "unsalted butter", "note": "softened", "grams": 168 },
+            { "amount": 0.5, "unit": "cup", "item": "light brown sugar", "grams": 110 },
+            { "amount": 0.5, "unit": "cup", "item": "granulated sugar", "grams": 100 },
+            { "amount": 1, "unit": "large", "item": "egg", "note": "room temperature" },
+            { "amount": 1, "unit": "teaspoon", "item": "vanilla extract" },
+            { "amount": 0.5, "unit": "teaspoon", "item": "peppermint extract" },
+            { "amount": 16, "unit": "ounces", "item": "peppermint bark", "note": "divided", "grams": 450 },
+            { "amount": 0.5, "unit": "cup", "item": "dark chocolate chips", "grams": 80 },
+            { "amount": 3.5, "unit": "whole", "item": "candy canes", "note": "3 to 4, crushed" }
+        ]
+    },
+    {
+        "id": "thumbprint-cookies",
+        "name": "Thumbprint Cookies",
+        "author": "John Kanell (Preppy Kitchen)",
+        "baseServings": 30,
+        "prepTime": "10 minutes",
+        "cookTime": "12 minutes",
+        "chillTime": "30 minutes",
+        "totalTime": "52 minutes",
+        "description": "Quick and buttery holiday thumbprint cookies filled with strawberry, raspberry, or apricot jam.",
+        "ingredients": [
+            { "amount": 1, "unit": "cup", "item": "unsalted butter", "note": "softened", "grams": 227 },
+            { "amount": 0.75, "unit": "cup", "item": "granulated sugar", "grams": 150 },
+            { "amount": 2, "unit": "large", "item": "egg yolks" },
+            { "amount": 1, "unit": "teaspoon", "item": "vanilla extract" },
+            { "amount": 0.5, "unit": "teaspoon", "item": "salt" },
+            { "amount": 3, "unit": "cups", "item": "all-purpose flour", "grams": 360 },
+            { "amount": 1, "unit": "tablespoon", "item": "milk or water", "note": "only if needed" },
+            { "amount": 0.333, "unit": "cup", "item": "fruit jam", "note": "strawberry, raspberry, or apricot jam" }
+        ]
+    },
+    {
+        "id": "butter-cookies",
+        "name": "Butter Cookies",
+        "author": "John Kanell (Preppy Kitchen)",
+        "baseServings": 16,
+        "prepTime": "15 minutes",
+        "cookTime": "10 minutes",
+        "chillTime": "1 hour",
+        "totalTime": "1 hour 25 minutes",
+        "description": "Crisp, melt-in-your-mouth butter cookies rolled in sanding sugar or coarse sugar.",
+        "ingredients": [
+            { "amount": 2, "unit": "cups", "item": "all-purpose flour", "grams": 240 },
+            { "amount": 1, "unit": "cup", "item": "unsalted butter", "note": "softened", "grams": 227 },
+            { "amount": 0.5, "unit": "teaspoon", "item": "salt" },
+            { "amount": 0.5, "unit": "cup", "item": "granulated sugar", "grams": 100 },
+            { "amount": 2, "unit": "large", "item": "egg yolks" },
+            { "amount": 2, "unit": "teaspoons", "item": "vanilla extract" },
+            { "amount": 0.333, "unit": "cup", "item": "sanding sugar or coarse sugar", "grams": 66 }
+        ]
+    }
+]
